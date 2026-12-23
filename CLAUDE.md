@@ -43,7 +43,9 @@ changes, both change. Type is Inter from Google Fonts, weights 200 to 600; the
 wordmark is 200-weight caps tracked .42em, matching the app's nav titles.
 
 Device frames (iPad, iPhone, Mac) are pure CSS; the screens inside them are
-JPEGs in `img/app/` made from `Marketing/screenshots-1.6/` in the app repo,
+JPEGs in `img/app/`. `iphone-workspace`, `iphone-grade`, `iphone-pdf-preview`
+and `iphone-chart` are the 1.8.1 App Store screenshots; the rest were made
+from `Marketing/screenshots-1.6/` in the app repo,
 plus `img/app/ipad-grade.mp4`, a simulator recording that plays in the hero
 iPad (the poster JPEG shows if the video is missing or motion is reduced).
 Rebuild the JPEGs from the app repo when the screens change, never retouch.
@@ -58,12 +60,14 @@ well-meaning edit.
   so does the pricing section. All three have to agree with what the App Store
   actually charges.
 - **Feature claims must match the shipped build**, not the roadmap. The live
-  build is 1.6 (2026-09-29): six constructions (raglan, circular yoke, set-in,
-  drop shoulder, hat, sock), nine sizes, iCloud sync, Mac. The stat "478
-  checks on every launch" is 1.6's engine self-check count; 1.7 raises it.
-  Units in centimetres, Knit your size, How Much Yarn, highlight my size,
-  read aloud and Siri counting are 1.7 and are only named as "in the works"
-  in the signup section until 1.7 is live.
+  build is 1.8.1 (2026-12-02). Check the App Store listing before adding a
+  feature here; work on 2.0 branches is not live. Never claim the app checks
+  its own math on launch: those self-checks are `#if DEBUG` only, so no
+  downloaded copy runs them.
+- **The sample pattern** (`#sample`) quotes The Chestnut Raglan, Skein's own
+  free pattern, from `Marketing/portfolio/chestnut_pattern.txt` in the app
+  repo. If that pattern changes, change the numbers here. Never put numbers
+  from someone else's paid pattern on this site.
 - **The free and paid split stated here is a promise.** Row counter, yarn stash,
   gauge tool, pattern library, and one fully graded size are free forever.
 - **The privacy policy must match actual behaviour.** It names Mixpanel, says
