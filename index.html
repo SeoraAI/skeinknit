@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SKEIN: Your Knitting Studio</title>
-<meta name="description" content="Grade a knitwear design across every size, with the math verified. Six constructions, XS to 5XL, a schematic drawn from the counts, and a row counter for the knitting. iPhone, iPad and Mac.">
+<meta name="description" content="Write a knitting pattern, grade it from XS to 5XL and export the PDF. Then knit from it, or from a PDF you already own, with a row counter that keeps your place. iPhone, iPad and Mac.">
 <link rel="canonical" href="https://skeinknit.com/">
 <meta property="og:title" content="SKEIN: Your Knitting Studio">
-<meta property="og:description" content="The grading engine for knitwear. One sample size in, every size out, with every stitch count verified.">
+<meta property="og:description" content="Write a knitting pattern, grade it from XS to 5XL, export the PDF and knit from it. iPhone, iPad and Mac.">
 <meta property="og:url" content="https://skeinknit.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Skein">
@@ -16,7 +16,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="SKEIN: Your Knitting Studio">
-<meta name="twitter:description" content="The grading engine for knitwear. One sample size in, every size out, with every stitch count verified.">
+<meta name="twitter:description" content="Write a knitting pattern, grade it from XS to 5XL, export the PDF and knit from it. iPhone, iPad and Mac.">
 <meta name="twitter:image" content="https://skeinknit.com/og-image.png">
 <meta name="theme-color" content="#FAF6F0">
 <link rel="icon" href="img/app/icon.png">
@@ -32,15 +32,15 @@
   "name": "SKEIN: Your Knitting Studio",
   "url": "https://skeinknit.com/",
   "image": "https://skeinknit.com/og-image.png",
-  "description": "Grading engine for knitwear designers and a row counter for knitters. Grade a design across nine sizes (XS to 5XL) in six constructions: raglan, circular yoke, set-in sleeve, drop shoulder, hat and sock. Yardage estimates, a schematic drawn from the achieved counts, multi-size pattern text, PDF export, and iCloud sync. Every stitch count is verified against the written instructions on every launch.",
-  "applicationCategory": "LifestyleApplication",
+  "description": "A knitting studio for iPhone, iPad and Mac. Write a pattern, grade it across nine sizes (XS to 5XL) in six constructions: raglan, circular yoke, set-in sleeve, drop shoulder, hat and sock, and export it as a Letter or A4 PDF with a schematic drawn from the stitch counts. Import pattern PDFs, count rows, make stitch charts, track yarn, and sync through your own iCloud.",
+  "applicationCategory": "ProductivityApplication",
   "operatingSystem": "iOS 17.0 or later, iPadOS 17.0 or later, macOS 14 or later",
   "installUrl": "https://apps.apple.com/us/app/skein-knitting-pattern-design/id6780070426",
   "offers": {
     "@type": "Offer",
     "price": "0",
     "priceCurrency": "USD",
-    "description": "Free to download. Designer Pro subscription $59.99 a year or $7.99 a month with a 7-day free trial."
+    "description": "Free to download. Designer Pro subscription $59.99 a year or $7.99 a month with a 7-day free trial for new subscribers."
   },
   "author": {
     "@type": "Organization",
@@ -157,8 +157,7 @@
   .step .n{font-size:3.2rem;font-weight:200;color:var(--clay);line-height:1;margin-bottom:.8rem}
   .step p{font-size:.93rem;color:#6b5a4d;margin-top:.4rem}
 
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.6rem}
-  @media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.6rem}
   .stat{border-top:1px solid var(--line);padding-top:1rem}
   .stat .v{font-size:clamp(2rem,4vw,2.8rem);font-weight:200;color:var(--chestnut);line-height:1;font-variant-numeric:tabular-nums}
   .stat .l{font-size:.78rem;color:var(--taupe);margin-top:.5rem;letter-spacing:.06em;text-transform:uppercase}
@@ -169,7 +168,7 @@
   .feature-list svg{width:22px;height:22px;stroke:var(--clay);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-top:2px}
 
   .phone-solo{width:min(280px,70vw);margin:0 auto;aspect-ratio:9/19.3;border-radius:14%/6.6%;background:#1d1a18;padding:3.2%;box-shadow:var(--shadow);position:relative}
-  .phone-solo .screen{width:100%;height:100%;border-radius:11%/5%;overflow:hidden;background:var(--cream)}
+  .phone-solo .screen{width:100%;height:100%;border-radius:11%/5%;overflow:hidden;background:var(--cream);position:relative}
   .phone-solo .island{position:absolute;top:2.2%;left:50%;width:34%;height:3.2%;border-radius:999px;background:#0b0a09;transform:translateX(-50%);z-index:2}
 
   .mac{width:min(760px,100%);margin:0 auto}
@@ -185,7 +184,8 @@
   .plan .amt{font-size:2.4rem;font-weight:200;margin:.6rem 0 0;line-height:1}
   .plan .per{font-size:.85rem;opacity:.75;margin-bottom:1.2rem}
   .plan ul{list-style:none;font-size:.92rem;display:grid;gap:.5rem;opacity:.95}
-  .plan ul li::before{content:"·";margin-right:.6rem;color:var(--clay)}
+  .plan ul li{padding-left:.9rem;text-indent:-.9rem}
+  .plan ul li::before{content:"·";display:inline-block;width:.9rem;text-indent:0;color:var(--clay)}
   .plan.pro ul li::before{color:#f3c9ab}
   .plan .btn{margin-top:1.4rem}
   .plan.pro .btn{background:#fff;color:var(--chestnut)}
@@ -198,6 +198,28 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:1.2rem 2rem;align-items:center;justify-content:space-between}
   footer a{text-decoration:none;color:#6b5a4d;margin-right:1.4rem}
   footer a:hover{color:var(--ink)}
+
+  /* ---- Sample pattern: pick a size, see it in the text and the table ---- */
+  .sample{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;margin-top:1.6rem;align-items:start}
+  .sample > *{min-width:0}
+  @media (max-width:860px){.sample{grid-template-columns:1fr}}
+  .sizes{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:2rem}
+  .sizes button{font:inherit;font-size:.85rem;font-weight:500;min-width:48px;min-height:44px;padding:0 .9rem;border-radius:999px;
+                border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+  .sizes button[aria-pressed="true"]{background:var(--chestnut);color:#fff;border-color:var(--chestnut)}
+  .sizes button:focus-visible{outline:2px solid var(--clay);outline-offset:2px}
+  .page{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2rem)}
+  .page h3{margin-bottom:.9rem}
+  .page h4{font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--chestnut);margin:1.2rem 0 .3rem}
+  .page p{font-size:.95rem;color:#4e4036}
+  .page .on{background:#f6dfd0;color:#6f3820;font-weight:600;border-radius:4px;padding:0 .2em}
+  .table-scroll{overflow-x:auto}
+  .page table{width:100%;border-collapse:collapse;font-size:.86rem;font-variant-numeric:tabular-nums}
+  .page th,.page td{padding:.5rem .45rem;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+  .page thead th{font-size:.74rem;font-weight:500;color:#6b5a4d;white-space:normal;vertical-align:bottom;line-height:1.3}
+  .page th:first-child{text-align:left;font-weight:500}
+  .page tr.on th,.page tr.on td{background:#f6dfd0;color:#6f3820;font-weight:600}
+  .page .fine{font-size:.8rem;color:#6b5a4d;margin-top:.9rem}
 
   /* ---- Reveal on scroll ---- */
   .reveal{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
@@ -219,6 +241,7 @@
     <a class="wordmark" href="#top">SKEIN</a>
     <ul>
       <li><a href="#grade">Grading</a></li>
+      <li><a href="#write">Writing</a></li>
       <li><a href="#knit">Knitting</a></li>
       <li><a href="#mac">Mac</a></li>
       <li><a href="#pricing">Pricing</a></li>
@@ -233,8 +256,8 @@
   <div class="wrap">
     <div>
       <p class="caps reveal">iPhone · iPad · Mac</p>
-      <h1 class="reveal d1">Every size.<br>Every stitch.<br><em>Verified.</em></h1>
-      <p class="lede reveal d2">Enter one sample size's gauge and measurements. Skein writes the stitch and row counts for all nine sizes, the shaping, the schematic and the pattern text, and checks its own math every time it opens.</p>
+      <h1 class="reveal d1">Write it.<br>Grade it.<br><em>Knit it.</em></h1>
+      <p class="lede reveal d2">Start with one sample size. Skein works out the stitch counts and shaping for all nine, draws the schematic, and helps you turn it into a PDF you can print or share. Then it keeps your place while you knit.</p>
       <div class="cta reveal d3">
         <a class="btn" href="https://apps.apple.com/us/app/skein-knitting-pattern-design/id6780070426">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.5 2-3.7 2.1-3.8-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.8-1.7 0-3.2 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.9 1.2 1.9 2.6 3.2 2.5 1.3-.1 1.8-.8 3.3-.8s2 .8 3.3.8c1.4 0 2.3-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.9-1.1-2.9-4zM14 5.2c.7-.8 1.2-2 1-3.2-1 .1-2.2.7-2.9 1.5-.6.7-1.2 1.9-1.1 3 1.1.1 2.3-.6 3-1.3z"/></svg>
@@ -242,7 +265,7 @@
         </a>
         <a class="btn ghost" href="#grade">See how it grades</a>
       </div>
-      <p class="fine reveal d3">Free to download. <b>Designer Pro</b> for every size, with a 7-day free trial.</p>
+      <p class="fine reveal d3">Free to download. <b>Designer Pro</b> for every size, with a 7-day free trial for new subscribers.</p>
     </div>
 
     <div class="stage reveal d1" id="stage">
@@ -258,9 +281,9 @@
       <div class="iphone float" data-depth="26" style="animation-delay:-3s">
         <div class="island"></div>
         <div class="screen xfade" data-xfade="4200">
-          <img class="on" src="img/app/iphone-knit.jpg" alt="Skein's Knit tab: a row counter for the project on the needles">
-          <img src="img/app/iphone-grade-results.jpg" alt="Skein's grading results on iPhone">
-          <img src="img/app/iphone-start-knitting.jpg" alt="Start Knitting from a pattern, a graded size, or blank sections">
+          <img class="on" src="img/app/iphone-workspace.jpg" alt="Designer Workspace on iPhone: a raglan pattern with size M highlighted in every bracket">
+          <img src="img/app/iphone-grade.jpg" alt="Size M of a graded raglan on iPhone, with its schematic">
+          <img src="img/app/iphone-knit.jpg" alt="Skein's Knit tab: a row counter for the project on the needles">
         </div>
       </div>
     </div>
@@ -269,23 +292,22 @@
 
 <div class="marquee" aria-hidden="true">
   <div class="track">
-    <span>Top-down raglan</span><span>Circular yoke</span><span>Set-in sleeve</span><span>Drop shoulder</span><span>Hat</span><span>Sock</span><span>XS to 5XL</span><span>Schematic from the counts</span><span>Multi-size pattern text</span>
-    <span>Top-down raglan</span><span>Circular yoke</span><span>Set-in sleeve</span><span>Drop shoulder</span><span>Hat</span><span>Sock</span><span>XS to 5XL</span><span>Schematic from the counts</span><span>Multi-size pattern text</span>
+    <span>Top-down raglan</span><span>Circular yoke</span><span>Set-in sleeve</span><span>Drop shoulder</span><span>Hat</span><span>Sock</span><span>XS to 5XL</span><span>Stitch charts</span><span>Letter and A4 PDF</span>
+    <span>Top-down raglan</span><span>Circular yoke</span><span>Set-in sleeve</span><span>Drop shoulder</span><span>Hat</span><span>Sock</span><span>XS to 5XL</span><span>Stitch charts</span><span>Letter and A4 PDF</span>
   </div>
 </div>
 
 <section id="grade">
   <div class="wrap">
     <p class="caps reveal">For designers</p>
-    <h2 class="reveal d1">Grade it once.<br>Publish every size.</h2>
+    <h2 class="reveal d1">Grade it once.<br>Write every size.</h2>
     <p class="lede reveal d2" style="margin-top:1rem">Grading is the afternoon with the spreadsheet, and the place where one wrong stitch quietly ruins a size you will never knit yourself. Skein does the arithmetic, tells you when a size will not work, and writes the pattern the way a published one reads.</p>
     <div class="steps">
-      <div class="step reveal"><div class="n">1</div><h3>Your sample size</h3><p>Gauge, neck, yoke depth, upper arm, cuff, sleeve. The numbers you already have from the swatch and the sweater on the table.</p></div>
+      <div class="step reveal"><div class="n">1</div><h3>Your sample size</h3><p>Gauge, neck, yoke depth, upper arm, cuff, sleeve, in inches or centimetres. The numbers you already have from the swatch and the sweater on the table.</p></div>
       <div class="step reveal d1"><div class="n">2</div><h3>Nine sizes, six constructions</h3><p>Raglan, circular yoke, set-in sleeve, drop shoulder, hat and sock, XS to 5XL, with per-size shaping rather than one number scaled up.</p></div>
       <div class="step reveal d2"><div class="n">3</div><h3>The pattern, written</h3><p>Instructions with the sizes in brackets, 96 (104, 112, 120) sts, a schematic drawn from the achieved counts, yardage per size, and a PDF to export.</p></div>
     </div>
     <div class="stats reveal">
-      <div class="stat"><div class="v" data-count="478">0</div><div class="l">Checks on every launch</div></div>
       <div class="stat"><div class="v" data-count="6">0</div><div class="l">Constructions</div></div>
       <div class="stat"><div class="v" data-count="9">0</div><div class="l">Sizes, XS to 5XL</div></div>
       <div class="stat"><div class="v" data-count="3">0</div><div class="l">Platforms, one purchase</div></div>
@@ -302,16 +324,91 @@
         <li><svg viewBox="0 0 24 24"><path d="M4 20h16M6 20V9l6-5 6 5v11M9 20v-6h6v6"/></svg><span><b>Schematic from the numbers</b>Drawn from the stitch counts Skein actually produces, never from a separately typed measurement.</span></li>
         <li><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="9"/></svg><span><b>Repeat-aware</b>Pick a stitch motif and every size holds whole repeats; the note tells you exactly how far a snapped cast-on moved the finished measurement.</span></li>
         <li><svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg><span><b>Honest about the fit</b>Set-in sleeves report the cap-to-armhole ease. A yoke that does not fit its depth says so instead of printing a number that looks fine.</span></li>
-        <li><svg viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg><span><b>Self-checked, every launch</b>Hundreds of assertions run against the engine each time the app opens. If one ever failed, you would know before a size knit wrong.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/></svg><span><b>You have the last word</b>Look over the stitch-count warnings and confirm your measurements before you grade. Good arithmetic still deserves a knitted sample and a tech editor.</span></li>
       </ul>
     </div>
     <div class="reveal d1">
       <div class="phone-solo float">
         <div class="island"></div>
         <div class="screen xfade" data-xfade="3600">
-          <img class="on" src="img/app/iphone-grade-results.jpg" alt="A raglan graded on iPhone with the schematic and size XS instructions">
+          <img class="on" src="img/app/iphone-grade.jpg" alt="Size M of a graded raglan on iPhone, with its lettered schematic">
           <img src="img/app/iphone-hat-schematic.jpg" alt="A hat graded on iPhone, with its schematic">
-          <img src="img/app/iphone-pdf-schematic.jpg" alt="The exported pattern PDF with the schematic and finished measurements">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sample">
+  <div class="wrap">
+    <p class="caps reveal">A real pattern</p>
+    <h2 class="reveal d1" style="margin-top:.8rem">Find your size in it.</h2>
+    <p class="lede reveal d2" style="margin-top:1rem">These are lines from The Chestnut Raglan, the top-down pullover that comes free in the app. Pick a size and follow it through the instructions and the measurements.</p>
+    <div class="sizes" role="group" aria-label="Highlight a size">
+      <button type="button" data-s="0" aria-pressed="false">XS</button>
+      <button type="button" data-s="1" aria-pressed="false">S</button>
+      <button type="button" data-s="2" aria-pressed="true">M</button>
+      <button type="button" data-s="3" aria-pressed="false">L</button>
+      <button type="button" data-s="4" aria-pressed="false">XL</button>
+      <button type="button" data-s="5" aria-pressed="false">2XL</button>
+      <button type="button" data-s="6" aria-pressed="false">3XL</button>
+      <button type="button" data-s="7" aria-pressed="false">4XL</button>
+      <button type="button" data-s="8" aria-pressed="false">5XL</button>
+    </div>
+    <div class="sample">
+      <div class="page">
+        <h3>The Chestnut Raglan</h3>
+        <h4>Neck</h4>
+        <p>With the smaller 16 in circular, CO <span data-s="0">96</span> (<span data-s="1">96</span>, <span data-s="2" class="on">100</span>, <span data-s="3">100</span>, <span data-s="4">104</span>, <span data-s="5">104</span>, <span data-s="6">108</span>, <span data-s="7">112</span>, <span data-s="8">112</span>) sts. Place the BOR marker and join to work in the round, being careful not to twist.</p>
+        <h4>Separating the sleeves</h4>
+        <p>K the <span data-s="0">73</span> (<span data-s="1">80</span>, <span data-s="2" class="on">87</span>, <span data-s="3">94</span>, <span data-s="4">101</span>, <span data-s="5">108</span>, <span data-s="6">115</span>, <span data-s="7">122</span>, <span data-s="8">127</span>) back sts. CO <span data-s="0">8</span> (<span data-s="1">10</span>, <span data-s="2" class="on">12</span>, <span data-s="3">14</span>, <span data-s="4">16</span>, <span data-s="5">18</span>, <span data-s="6">20</span>, <span data-s="7">22</span>, <span data-s="8">26</span>) sts for each underarm.</p>
+        <h4>Body</h4>
+        <p><span data-s="0">166</span> (<span data-s="1">184</span>, <span data-s="2" class="on">202</span>, <span data-s="3">220</span>, <span data-s="4">238</span>, <span data-s="5">256</span>, <span data-s="6">274</span>, <span data-s="7">292</span>, <span data-s="8">310</span>) body sts.</p>
+        <p class="fine">Shortened from the full pattern, which has every step.</p>
+      </div>
+      <div class="page">
+        <h3>Finished measurements</h3>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Finished measurements by size">
+        <table>
+          <thead><tr><th scope="col">Size</th><th scope="col">Chest, in</th><th scope="col">Yoke, in</th><th scope="col">Body, in</th><th scope="col">Body sts</th><th scope="col">Sleeve sts</th></tr></thead>
+          <tbody>
+            <tr data-s="0"><th scope="row">XS</th><td>36⅞</td><td>8</td><td>13</td><td>166</td><td>58</td></tr>
+            <tr data-s="1"><th scope="row">S</th><td>40⅞</td><td>8½</td><td>13</td><td>184</td><td>64</td></tr>
+            <tr data-s="2" class="on"><th scope="row">M</th><td>44⅞</td><td>9</td><td>13½</td><td>202</td><td>68</td></tr>
+            <tr data-s="3"><th scope="row">L</th><td>48⅞</td><td>9½</td><td>13½</td><td>220</td><td>72</td></tr>
+            <tr data-s="4"><th scope="row">XL</th><td>52⅞</td><td>10½</td><td>14</td><td>238</td><td>76</td></tr>
+            <tr data-s="5"><th scope="row">2XL</th><td>56⅞</td><td>11½</td><td>14</td><td>256</td><td>84</td></tr>
+            <tr data-s="6"><th scope="row">3XL</th><td>60⅞</td><td>12½</td><td>14½</td><td>274</td><td>88</td></tr>
+            <tr data-s="7"><th scope="row">4XL</th><td>64⅞</td><td>13</td><td>14½</td><td>292</td><td>92</td></tr>
+            <tr data-s="8"><th scope="row">5XL</th><td>68⅞</td><td>13½</td><td>15</td><td>310</td><td>96</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p class="fine">18 sts and 24 rnds to 4 in. Body length is from the underarm. Sleeve stitches are at the top of the sleeve.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="write" style="background:var(--card)">
+  <div class="wrap split">
+    <div class="reveal">
+      <p class="caps">Designer Workspace</p>
+      <h2 style="margin-top:.8rem">From your notes to a pattern someone else can knit.</h2>
+      <ul class="feature-list">
+        <li><svg viewBox="0 0 24 24"><path d="M4 20l4-1L19 8l-3-3L5 16z"/></svg><span><b>Your words, your photos</b>Write the instructions, add notes and photos, and drop the graded sizes in where they belong.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h13"/></svg><span><b>One size at a glance</b>Choose a size and its number lights up in every bracket, so you can read the pattern through as that knitter.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 12h16M12 4v16"/></svg><span><b>Stitch charts with a key</b>Draw a chart flat or in the round, with cables and special stitches. The key lists only the symbols you used.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M7 9V3h10v6M7 17H4V9h16v8h-3M7 14h10v7H7z"/></svg><span><b>A PDF to print or share</b>Letter or A4, with a preview of the pages before you export.</span></li>
+      </ul>
+    </div>
+    <div class="reveal d1">
+      <div class="phone-solo float">
+        <div class="island"></div>
+        <div class="screen xfade" data-xfade="3600">
+          <img class="on" src="img/app/iphone-pdf-preview.jpg" alt="Pattern preview on iPhone with the choice of US Letter or A4">
+          <img src="img/app/iphone-chart.jpg" alt="A cable chart on iPhone with its symbol key">
+          <img src="img/app/iphone-workspace.jpg" alt="Pattern instructions with size M highlighted in every bracket">
         </div>
       </div>
     </div>
@@ -326,7 +423,6 @@
         <div class="screen xfade" data-xfade="3800">
           <img class="on" src="img/app/iphone-knit.jpg" alt="Skein's Knit tab with a row counter for the current project">
           <img src="img/app/iphone-start-knitting.jpg" alt="Start Knitting: from a pattern, a graded size, or blank sections">
-          <img src="img/app/iphone-patterns.jpg" alt="The pattern library, with the free Chestnut Raglan">
         </div>
       </div>
     </div>
@@ -335,10 +431,11 @@
       <h2 style="margin-top:.8rem">Open the app and you are on the row you put down.</h2>
       <ul class="feature-list">
         <li><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg><span><b>A row counter that keeps its place</b>Sections, rows, notes on the row, and the count on your Lock Screen and Dynamic Island while you knit.</span></li>
-        <li><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span><b>Start Knitting This Size</b>Grade a sweater, tap the size you are casting on, and it becomes a tracked project with every section's row count filled in.</span></li>
-        <li><svg viewBox="0 0 24 24"><path d="M4 7h16v12H4zM4 7l8-4 8 4"/></svg><span><b>Patterns, stash and gauge</b>Keep your PDFs in a library, log the yarn you own by weight and colourway, and check gauge on a built-in swatch window.</span></li>
-        <li><svg viewBox="0 0 24 24"><path d="M7 17a4 4 0 010-8 5 5 0 019.6-1.4A4 4 0 0117 17z"/></svg><span><b>Your own iCloud</b>Everything syncs between iPhone, iPad and Mac through your iCloud. No Skein account, ever.</span></li>
-        <li><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a7 7 0 0114 0c0 5.5-7 10-7 10z"/></svg><span><b>The Chestnut Raglan, included</b>A relaxed top-down pullover in nine sizes, graded with Skein, free inside the app.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7"/></svg><span><b>Bring the PDF you already own</b>Keep it in your library, save your page and a reading marker, and come back to the same place. Your original stays unchanged.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10zM17 9a4 4 0 010 6"/></svg><span><b>Hands on the needles</b>Have your instructions read aloud, as slowly as you like, with pauses between them. Say "Hey Siri, next row in Skein" to count.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span><b>Start Knitting This Size</b>Grade a sweater, tap the size you are casting on, and it becomes a project with every section's row count filled in.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M4 7h16v12H4zM4 7l8-4 8 4"/></svg><span><b>Yarn, gauge and needles</b>Log the yarn you own, check your gauge and needle size, and see how much yarn a sweater, hat or pair of socks will take.</span></li>
+        <li><svg viewBox="0 0 24 24"><path d="M7 17a4 4 0 010-8 5 5 0 019.6-1.4A4 4 0 0117 17z"/></svg><span><b>Your own iCloud</b>Projects, patterns, PDFs and photos sync between iPhone, iPad and Mac through your iCloud. No Skein account, ever.</span></li>
       </ul>
     </div>
   </div>
@@ -349,7 +446,7 @@
     <div style="text-align:center;max-width:620px;margin:0 auto 2.6rem">
       <p class="caps reveal">Native on Mac</p>
       <h2 class="reveal d1" style="margin-top:.8rem">The same engine, on the desk where the pattern gets written.</h2>
-      <p class="lede reveal d2" style="margin:1rem auto 0">One purchase covers iPhone, iPad and Mac. Grade at the desk, knit from the phone, and the Designer Workspace exports the finished PDF with the schematic and measurements on the last page, the way a published pattern reads.</p>
+      <p class="lede reveal d2" style="margin:1rem auto 0">One purchase covers iPhone, iPad and Mac. Grade and write at the desk, knit from the phone. The finished PDF ends with the schematic and measurements, the way a published pattern reads.</p>
     </div>
     <div class="mac reveal d2">
       <div class="bezel"><div class="screen xfade" data-xfade="4600">
@@ -373,11 +470,12 @@
         <div class="amt">$0</div>
         <div class="per">forever</div>
         <ul>
-          <li>Row counter with Live Activity</li>
-          <li>Pattern library, yarn stash, gauge tool</li>
+          <li>The Chestnut Raglan, in nine sizes</li>
+          <li>Import and knit from your own PDFs</li>
+          <li>Row counter, on your Lock Screen too</li>
+          <li>Yarn stash, gauge and yarn estimates</li>
           <li>iCloud sync across your devices</li>
-          <li>The Chestnut Raglan pattern</li>
-          <li>Grade one full size, in every construction</li>
+          <li>One graded size, in all six constructions</li>
         </ul>
         <a class="btn ghost" href="https://apps.apple.com/us/app/skein-knitting-pattern-design/id6780070426">Download</a>
       </div>
@@ -386,14 +484,15 @@
         <div class="amt">$59.99</div>
         <div class="per">a year, or $7.99 a month</div>
         <ul>
+          <li>Everything in Free</li>
           <li>All nine sizes, XS to 5XL</li>
-          <li>Multi-size pattern text with bracketed sizes</li>
-          <li>Designer Workspace and PDF export</li>
-          <li>Per-size yardage from your weighed swatch</li>
-          <li>Stitch motifs and charts in the grade</li>
+          <li>Pattern text with the sizes in brackets</li>
+          <li>Designer Workspace for writing patterns</li>
+          <li>Letter and A4 PDFs to print or share</li>
+          <li>Yardage for every size</li>
         </ul>
         <a class="btn" href="https://apps.apple.com/us/app/skein-knitting-pattern-design/id6780070426">Start the 7-day free trial</a>
-        <small>Less than a tenth of one outsourced grading job. Cancel any time in Settings.</small>
+        <small>The free trial is for new subscribers. Renews automatically until you cancel, any time, in your Apple account settings.</small>
       </div>
     </div>
   </div>
@@ -402,8 +501,8 @@
 <section class="signup">
   <div class="wrap">
     <p class="caps reveal">Stay in the loop</p>
-    <h2 class="reveal d1" style="margin-top:.8rem">New constructions, in your inbox.</h2>
-    <p class="lede reveal d2" style="margin:1rem 0 1.4rem">Centimetres, a yarn estimator and hands-free counting are in the works. Leave your email and I will tell you when they land. Nothing else, and never shared.</p>
+    <h2 class="reveal d1" style="margin-top:.8rem">What is new, in your inbox.</h2>
+    <p class="lede reveal d2" style="margin:1rem 0 1.4rem">I am still building Skein. Leave your email and I will tell you when something new is ready. Nothing else, and never shared.</p>
     <!-- EMAIL CAPTURE: Kit inline form "Clare". The script mounts the form where this tag sits. -->
     <script async data-uid="d095d05aa2" src="https://skein-2.kit.com/d095d05aa2/index.js"></script>
     <p class="fine">No spam, no list-selling, unsubscribe whenever.</p>
@@ -458,6 +557,15 @@
     });
   }, {threshold:.6});
   document.querySelectorAll('[data-count]').forEach(function(el){ counted.observe(el); });
+
+  // Sample pattern: light up the chosen size.
+  var sample = document.getElementById('sample');
+  sample.querySelectorAll('.sizes button').forEach(function(b){
+    b.addEventListener('click', function(){
+      sample.querySelectorAll('.sizes button').forEach(function(o){ o.setAttribute('aria-pressed', o === b); });
+      sample.querySelectorAll('.sample [data-s]').forEach(function(el){ el.classList.toggle('on', el.dataset.s === b.dataset.s); });
+    });
+  });
 
   // The devices lean with the pointer, a little.
   var stage = document.getElementById('stage');
