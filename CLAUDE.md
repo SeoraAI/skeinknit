@@ -22,7 +22,7 @@ There is no way to run anything here.
 | --- | --- |
 | `index.html` | The whole landing page, styles included |
 | `grading.html` | Paid pattern grading service: prices, terms and contact. Its Instrument Serif look is the approved studio style. Photos in `img/grading/` are by Stefan Springman; keep the credit. Do not quote Lakehouse stitch counts, they are unresolved |
-| `patterns.html` | Pattern store. The Lakehouse Pullover and the Garter Stitch Baby Sweater stay "coming soon" until each is tech edited and test knit; the comment above it says how to put it on sale. The price must match the checkout. The Lakehouse photos in `img/patterns/` are by Stefan Springman; keep the credit |
+| `patterns.html` | Pattern store. The Lakehouse Pullover, the Garter Stitch Baby Sweater and the Garter Brim Earflap Hat stay "coming soon" until each is tech edited and test knit; the comment above it says how to put it on sale. The price must match the checkout. The Lakehouse photos in `img/patterns/` are by Stefan Springman; keep the credit |
 | `support.html` | Real contact info. Apple requires the Support URL to lead here, not to the privacy policy |
 | `privacy-policy.html` | Must describe what the app actually does |
 | `terms-of-service.html` | Terms |
