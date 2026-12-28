@@ -21,6 +21,7 @@ There is no way to run anything here.
 | File | What it is |
 | --- | --- |
 | `index.html` | The whole landing page, styles included |
+| `grading.html` | Paid pattern grading service: prices, terms and contact. Its Instrument Serif look is the approved studio style. Photos in `img/grading/` are by Stefan Springman; keep the credit. Do not quote Lakehouse stitch counts, they are unresolved |
 | `support.html` | Real contact info. Apple requires the Support URL to lead here, not to the privacy policy |
 | `privacy-policy.html` | Must describe what the app actually does |
 | `terms-of-service.html` | Terms |
