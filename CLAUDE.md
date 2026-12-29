@@ -32,17 +32,21 @@ There is no way to run anything here.
 | `robots.txt`, `sitemap.xml` | Crawling |
 | `CNAME` | `skeinknit.com` |
 
-## The palette mirrors the app
+## The look
 
-```
---cream:#FAF6F0  --card:#F3ECE2    --ink:#2B1F18      --taupe:#9A8878
---chestnut:#8A4B2F (SkeinTheme.sage)  --clay:#C5714A   --line:rgba(43,31,24,.09)
-```
+Chosen by Julie on 2026-12-23, and shared with @skeinknit. It is the
+marketing look; the app keeps its own palette and type.
 
-These are `SkeinTheme` in the app after its 2026-09-01 warm chestnut repaint
-(the earlier sage/spruce site palette predates it and was wrong). If one side
-changes, both change. Type is Inter from Google Fonts, weights 200 to 600; the
-wordmark is 200-weight caps tracked .42em, matching the app's nav titles.
+- Headlines: Instrument Serif, large and tight, with one italic phrase.
+- Labels, body and the wordmark: Inter. The wordmark is caps tracked .42em.
+- Base: cream `#F7F0E6`, ink `#2B1F18`, deep chestnut `#5A3424`.
+- Bands on the landing page run chestnut `#7A4130`, brick `#8E3F38`, rust
+  `#9A4524`, mustard `#C99A2E`, olive `#5F5C33`, straw `#DCC27E`. Cream text
+  on the dark ones, ink on mustard and straw.
+- `index.html` holds the older app-palette CSS first and the brand look after
+  it, under "The brand look". The later block wins.
+- Photos of the Lakehouse Pullover are by Stefan Springman. Show them in their
+  true colour and keep the credit in the footer.
 
 Device frames (iPad, iPhone, Mac) are pure CSS; the screens inside them are
 JPEGs in `img/app/`. `iphone-workspace`, `iphone-grade`, `iphone-pdf-preview`
@@ -62,7 +66,7 @@ well-meaning edit.
   so does the pricing section. All three have to agree with what the App Store
   actually charges.
 - **Feature claims must match the shipped build**, not the roadmap. The live
-  build is 1.8.1 (2026-12-02). Check the App Store listing before adding a
+  build is 1.8.2 (2026-12-28). Check the App Store listing before adding a
   feature here; work on 2.0 branches is not live. Never claim the app checks
   its own math on launch: those self-checks are `#if DEBUG` only, so no
   downloaded copy runs them.
